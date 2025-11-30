@@ -1,0 +1,116 @@
+
+
+body {
+
+  margin: 0;
+  background: #cdd1c4;  
+  font-size: 28px;
+  font-family: "Caveat", cursive;
+}
+
+.card-white {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center; 
+}
+
+.btn-yellow {
+  background-color: #e8c547;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 24px;
+  font-family: 'Caveat', cursive;
+}
+
+
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+}
+p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px
+}
+
+/* 头像 */
+.profile-pic {
+  width: 180px;
+  border-radius: 100px;
+  display: block;
+  margin: 0 auto 10px;
+  text-align: center;
+}
+
+
+.card-white {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* 标题样式 */
+h1 {
+  color: #30323d;
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #30323d;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+
+a {
+  text-decoration: none;
+  color: #30323d;
+}
+
+a:hover {
+  color: #5d80bd;
+}
+
+/* 图标颜色统一 */
+.fa-brands {
+  color: #5c80bc !important;
+  font-size: 30px;
+  margin-right: 15px;
+}
+
+/* 社交链接：横排 */
+.social-links ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.social-links li {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+/* 小屏幕适配 */
+@media (max-width: 700px) {
+  .container {
+    padding: 15px;   /* 两边留一点空，不会贴边 */
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .profile-pic {
+    width: 100px;
+  }
+}
